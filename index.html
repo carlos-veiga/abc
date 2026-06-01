@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduInclusiva - Matemática para Todos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="accessibility-bar" role="complementary" aria-label="Ferramentas de Acessibilidade">
+        <button id="btn-font-decrease" aria-label="Diminuir tamanho do texto">A-</button>
+        <button id="btn-font-increase" aria-label="Aumentar tamanho do texto">A+</button>
+        <button id="btn-contrast" aria-label="Alternar Alto Contraste">Alternar Contraste</button>
+        <button id="btn-reader-mode" aria-label="Alternar Modo de Leitura Focada">Modo Leitura</button>
+    </div>
+
+    <header class="main-header">
+        <div class="header-container">
+            <div class="logo">Edu<span>Inclusiva</span></div>
+            <nav class="main-nav">
+                <a href="#funcionalidades">Recursos</a>
+                <a href="#depoimentos">Depoimentos</a>
+                <a href="#perguntas">Dúvidas</a>
+                <a href="#cadastro" class="btn-cta-nav">Começar Agora</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h1>Matemática descomplicada e adaptada para <strong>cada mente</strong>.</h1>
+                <p>Uma plataforma educacional inteligente que molda a interface e as atividades de matemática conforme as necessidades neurodivergentes de cada aluno.</p>
+                <a href="#cadastro" class="btn-primary-lg">Criar Conta Inclusiva</a>
+            </div>
+            <div class="hero-features-badge">
+                <div class="badge-item">🧠 TDAH & Autismo Friendly</div>
+                <div class="badge-item">📐 Matemática Adaptada</div>
+                <div class="badge-item">👁️ Interface Customizável</div>
+            </div>
+        </div>
+    </section>
+
+    <section id="funcionalidades" class="features-section">
+        <h2>Como a plataforma se transforma para você</h2>
+        <p class="section-subtitle">A tecnologia a serviço da inclusão pedagógica real.</p>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>Cadastro Personalizado</h3>
+                <p>O estudante indica seu perfil (TDAH, Autismo, Discalculia ou Regular) e a plataforma reconfigura estímulos visuais e blocos de exercícios automaticamente.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Painel do Professor</h3>
+                <p>Criação e recomendação de tarefas direcionadas com relatórios de evolução pedagógica sem sobrecarga cognitiva.</p>
+            </div>
+            <div class="feature-card">
+                <h3>Foco em Matemática</h3>
+                <p>Conteúdo focado do ensino fundamental ao médio, quebrado em micro-etapas visuais para evitar ansiedade matemática.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="cadastro" class="cta-form-section">
+        <div class="form-container">
+            <h2>Faça o Cadastro e Adapte o Site</h2>
+            <p>Selecione seu perfil para ver a interface se ajustar instantaneamente às suas necessidades pedagógicas.</p>
+            
+            <form id="app-registration-form" onsubmit="event.preventDefault();">
+                <div class="form-group">
+                    <label for="student-name">Nome Completo</label>
+                    <input type="text" id="student-name" placeholder="Ex: Gabriel Souza" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="student-role">Eu sou:</label>
+                    <select id="student-role" required>
+                        <option value="aluno">Aluno / Estudante</option>
+                        <option value="professor">Professor / Educador</option>
+                    </select>
+                </div>
+
+                <div class="form-group" id="neuro-group">
+                    <label for="student-neuro">Perfil de Aprendizado / Neurodivergência:</label>
+                    <select id="student-neuro">
+                        <option value="regular">Sem neurodivergência especificada (Geral)</option>
+                        <option value="tdah">TDAH (Interface com menos distrações e timers visuais)</option>
+                        <option value="autismo">Autismo (Layout limpo, alto suporte visual e cores suaves)</option>
+                        <option value="discalculia">Discalculia (Fontes limpas, suporte numérico e espaçamento expandido)</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn-submit-form">Configurar Meu Ambiente</button>
+            </form>
+        </div>
+    </section>
+
+    <section id="depoimentos" class="testimonials-section">
+        <h2>O que dizem nossa comunidade</h2>
+        <div id="carousel-container" class="carousel-wrapper">
+            </div>
+    </section>
+
+    <section id="perguntas" class="faq-section">
+        <h2>Perguntas Frequentes</h2>
+        <div id="accordion-container" class="accordion-wrapper">
+            </div>
+    </section>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 EduInclusiva. Plataforma definitiva de matemática acessível.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
